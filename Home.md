@@ -7,4 +7,6 @@ I hope to document the code base here in the wiki, mostly so I can keep track of
 ## Project Structure (to be updated as new functions/algorithms are added)
 
 - bioalgo:
-  - _strings_: algorithms for searching and manipulating DNA strings
+  - _strings_: algorithms for searching for patterns within and manipulating DNA strings
+  - _plot_: visualizations of DNA
+  - _motifs_: algorithms for scoring and finding patterns in motifs
